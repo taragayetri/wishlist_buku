@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75312062123",
+    "project_id": "apk-wishlistbuku",
+    "storage_bucket": "apk-wishlistbuku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75312062123:android:e61196a8ccf16b4a7661ee",
+        "android_client_info": {
+          "package_name": "com.example.wishlist_buku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhz8thMiUbsmiYhl1Ifwpr0efSPSakv2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
